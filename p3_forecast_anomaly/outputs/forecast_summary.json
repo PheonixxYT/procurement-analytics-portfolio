@@ -1,0 +1,61 @@
+{
+  "series_start": "2007-01",
+  "series_end": "2015-08",
+  "items": [
+    "Efavirenz 600mg, tablets, 30 Tabs",
+    "Nevirapine 200mg, tablets, 60 Tabs",
+    "Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs",
+    "Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs",
+    "HIV 1/2, Determine Complete HIV Kit, 100 Tests",
+    "ARV total (dose units)",
+    "HIV rapid tests total (tests)"
+  ],
+  "backtest": "4 origins x 6-month horizon",
+  "overall": {
+    "moving_avg_6": {
+      "MAPE": 1490.53,
+      "WAPE": 66.9,
+      "MAPE_3mo_total": 101.83,
+      "series_won_3mo": 3
+    },
+    "naive_last": {
+      "MAPE": 1290.95,
+      "WAPE": 93.48,
+      "MAPE_3mo_total": 187.79,
+      "series_won_3mo": 0
+    },
+    "sarima": {
+      "MAPE": 1573.4,
+      "WAPE": 75.82,
+      "MAPE_3mo_total": 67.8,
+      "series_won_3mo": 4
+    },
+    "seasonal_naive": {
+      "MAPE": 1051.41,
+      "WAPE": 81.75,
+      "MAPE_3mo_total": 83.97,
+      "series_won_3mo": 0
+    }
+  },
+  "best_model_by_item": {
+    "ARV total (dose units)": "sarima",
+    "Efavirenz 600mg, tablets, 30 Tabs": "sarima",
+    "HIV 1/2, Determine Complete HIV Kit, 100 Tests": "moving_avg_6",
+    "HIV rapid tests total (tests)": "moving_avg_6",
+    "Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs": "moving_avg_6",
+    "Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs": "sarima",
+    "Nevirapine 200mg, tablets, 60 Tabs": "sarima"
+  },
+  "plots": [
+    "forecast_efavirenz_600mg_tablets_30_tabs.png",
+    "forecast_nevirapine_200mg_tablets_60_tabs.png",
+    "forecast_lamivudine_zidovudine_150_300mg_tablets_.png",
+    "forecast_lamivudine_nevirapine_zidovudine_150_200.png",
+    "forecast_hiv_1_2_determine_complete_hiv_kit_100_t.png",
+    "forecast_arv_total_dose_units.png",
+    "forecast_hiv_rapid_tests_total_tests.png"
+  ],
+  "selection_metric": "MAPE_3mo_total",
+  "sarima_beats_seasonal_naive_3mo": 4,
+  "sarima_beats_naive_last_3mo": 7
+}

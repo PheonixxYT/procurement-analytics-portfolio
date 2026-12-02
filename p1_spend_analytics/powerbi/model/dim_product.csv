@@ -1,0 +1,185 @@
+product_key,item_description,product_group,sub_classification,molecule_test_type,brand,dosage,dosage_form,units_per_pack
+1,"#102198**Didanosine 200mg [Videx], tablets, 60 Tabs",ARV,Pediatric,Didanosine,Videx,200mg,Tablet,60
+2,"#108853** HIV, Genie II HIV-1/HIV-2 Kit, 40 Tests",HRDT,HIV test,"HIV, Genie II HIV-1/HIV-2 Kit",Genie,,Test kit,40
+3,"#109435**HIV, OraQuick Controls Kit, 3 Vials",HRDT,HIV test - Ancillary,"HIV, OraQuick Controls Kit, 3 Vials",OraQuick,,Test kit - Ancillary,3
+4,"#109436**HIV 1, Uni-Gold Recombigen HIV Control, Vial 2 x 0.5 ml",HRDT,HIV test - Ancillary,"HIV 1, Uni-Gold Recombigen HIV Control, Vial 2 x 0.5 ml",Uni-Gold,,Test kit - Ancillary,2
+5,"#109440**HIV 1/2, INSTI HIV Antibody Individual POC, 1 Test",HRDT,HIV test,"HIV 1/2, INSTI HIV Antibody Individual POC, 1 Test",INSTi,,Test kit,1
+6,"Abacavir 20mg/ml [Ziagen], oral solution, Bottle, 240 ml",ARV,Pediatric,Abacavir,Ziagen,20mg/ml,Oral solution,240
+7,"Abacavir 20mg/ml, [DON] oral solution, Bottle, 240 ml",ARV,Pediatric,Abacavir,Generic,20mg/ml,Oral solution,240
+8,"Abacavir 20mg/ml, oral solution w/syringe, Bottle, 240 ml",ARV,Pediatric,Abacavir,Generic,20mg/ml,Oral solution,240
+9,"Abacavir 20mg/ml, oral solution, Bottle, 240 ml",ARV,Pediatric,Abacavir,Generic,20mg/ml,Oral solution,240
+10,"Abacavir 300mg [Ziagen], tablets, Blister 6 x 10 Tabs",ARV,Adult,Abacavir,Ziagen,300mg,Tablet - blister,60
+11,"Abacavir 300mg, tablets, 60 Tabs",ARV,Adult,Abacavir,Generic,300mg,Tablet,60
+12,"Abacavir 60mg, dispersible tablets, 60 Tabs",ARV,Pediatric,Abacavir,Generic,60mg,Chewable/dispersible tablet,60
+13,"Abacavir/Lamivudine 60/30mg, dispersible tablets, 60 Tabs",ARV,Pediatric,Abacavir/Lamivudine,Generic,60/30mg,Chewable/dispersible tablet - FDC,60
+14,"Abacavir/Lamivudine 60/30mg, tablets, 30 Tabs",ARV,Pediatric,Abacavir/Lamivudine,Generic,60/30mg,Tablet - FDC,30
+15,"Abacavir/Lamivudine 60/30mg, tablets, 60 Tabs",ARV,Pediatric,Abacavir/Lamivudine,Generic,60/30mg,Tablet - FDC,60
+16,"Abacavir/Lamivudine 600/300mg, scored tablets, 30 Tabs",ARV,Adult,Abacavir/Lamivudine,Generic,600/300mg,Tablet - FDC,30
+17,"Abacavir/Lamivudine 600/300mg, tablets, 30 Tabs",ARV,Adult,Abacavir/Lamivudine,Generic,600/300mg,Tablet - FDC,30
+18,"Abacavir/Lamivudine/Zidovudine 300/150/300mg [Trizivir], tablets, 60 Tabs",ARV,Adult,Abacavir/Lamivudine/Zidovudine,Trizivir,300/150/300mg,Tablet - FDC,60
+19,"Abacavir/Lamivudine/Zidovudine 300/150/300mg, tablets, 60 Tabs",ARV,Adult,Abacavir/Lamivudine/Zidovudine,Generic,300/150/300mg,Tablet - FDC,60
+20,"Artemether/Lumefantrine 20/120mg [Coartem], scored tablets, Blister 30 x 18 Tabs",ACT,ACT,Artemether/Lumefantrine,Coartem,20/120mg,Tablet - FDC + blister,540
+21,"Artemether/Lumefantrine 20/120mg [Coartem], scored tablets, Blister 30 x 24 Tabs",ACT,ACT,Artemether/Lumefantrine,Coartem,20/120mg,Tablet - FDC + blister,720
+22,"Artesunate+Amodiaquine 50+153mg, tablets, co-blister 12+12 Tabs",ACT,ACT,Artesunate+Amodiaquine,Generic,50+153mg,Tablet - FDC + co-blister,24
+23,"Artesunate+Amodiaquine 50+153mg, tablets, co-blister 6+6 Tabs",ACT,ACT,Artesunate+Amodiaquine,Generic,50+153mg,Tablet - FDC + co-blister,12
+24,"Atazanavir 150mg [Reyataz], capsules, 60 Caps",ARV,Pediatric,Atazanavir,Reyataz,150mg,Capsule,60
+25,"Atazanavir 150mg, capsules, 60 Caps",ARV,Pediatric,Atazanavir,Generic,150mg,Capsule,60
+26,"Atazanavir 200mg [Reyataz], capsules, 60 Caps",ARV,Pediatric,Atazanavir,Reyataz,200mg,Capsule,60
+27,"Atazanavir 200mg, capsules, 60 Caps",ARV,Pediatric,Atazanavir,Generic,200mg,Capsule,60
+28,"Atazanavir 300mg, capsules, 30 Caps",ARV,Adult,Atazanavir,Generic,300mg,Capsule,30
+29,"Atazanavir/Ritonavir 300/100mg, tablets, 30 Tabs",ARV,Adult,Atazanavir/Ritonavir,Generic,300/100mg,Tablet,30
+30,"Capillary Tubes, for Determine, EDTA, 50uL,100 Pcs",HRDT,HIV test - Ancillary,"HIV, Capillary Tubes, for Determine, EDTA, 50uL,100 Pcs",Determine,,Test kit - Ancillary,100
+31,"Chase Buffer, Determine, 100 Tests, 2.5ml x 1 Vial",HRDT,HIV test - Ancillary,"Chase Buffer, Determine, 100 Tests, 2.5ml x 1 Vial",Determine,,Test kit - Ancillary,1
+32,"Chloroquine 150mg base (as phosphate), [DON] tablets, 1000 Tabs",ANTM,Malaria,Chloroquine base (as phosphate),Generic,150mg,Tablet,1000
+33,"Chloroquine 150mg base (as phosphate), tablets, 1000 Tabs",ANTM,Malaria,Chloroquine base (as phosphate),Generic,150mg,Tablet,1000
+34,"Darunavir 300mg [Prezista], tablets, 120 Tabs",ARV,Adult,Darunavir,Prezista,300mg,Tablet,120
+35,"Darunavir 600mg [Prezista], tablets, 60 Tabs",ARV,Adult,Darunavir,Prezista,600mg,Tablet,60
+36,"Didanosine 100mg [Videx],chewable tablets, 60 Tabs",ARV,Pediatric,Didanosine,Videx,100mg,Chewable/dispersible tablet,60
+37,"Didanosine 100mg, chewable/dispersible tablets, 60 Tabs",ARV,Pediatric,Didanosine,Generic,100mg,Chewable/dispersible tablet,60
+38,"Didanosine 125mg, delayed-release capsules, 30 Caps",ARV,Pediatric,Didanosine,Generic,125mg,Delayed-release capsules,30
+39,"Didanosine 200mg, [DON] delayed-release capsules, 30 Caps",ARV,Pediatric,Didanosine,Generic,200mg,Delayed-release capsules,30
+40,"Didanosine 200mg, chewable/dispersible tablets, 60 Tabs",ARV,Pediatric,Didanosine,Generic,200mg,Chewable/dispersible tablet,60
+41,"Didanosine 200mg, delayed-release capsules, 30 Caps",ARV,Pediatric,Didanosine,Generic,200mg,Delayed-release capsules,30
+42,"Didanosine 250mg, delayed-release capsules, 30 Caps",ARV,Adult,Didanosine,Generic,250mg,Delayed-release capsules,30
+43,"Didanosine 25mg [Videx], chewable tablets, 60 Tabs",ARV,Pediatric,Didanosine,Videx,25mg,Chewable/dispersible tablet,60
+44,"Didanosine 2g [Videx], powder for oral solution 10mg/ml, reconstitute to 200 ml",ARV,Pediatric,Didanosine,Videx,2g,Powder for oral solution,200
+45,"Didanosine 400mg, delayed-release capsules, 30 Caps",ARV,Adult,Didanosine,Generic,400mg,Delayed-release capsules,30
+46,"Didanosine 50mg [Videx], chewable tablets, 60 Tabs",ARV,Pediatric,Didanosine,Videx,50mg,Chewable/dispersible tablet,60
+47,"Didanosine EC 250mg [Videx EC], delayed-release capsules, Blister 3 x 10 Caps",ARV,Adult,Didanosine EC,Videx EC,250mg,Delayed-release capsules - blister,30
+48,"Didanosine EC 400mg [Videx EC], delayed-release capsules, Blister 3 x 10 Caps",ARV,Adult,Didanosine EC,Videx EC,400mg,Delayed-release capsules - blister,30
+49,"Efavirenz 200mg [Stocrin/Sustiva], capsule, 90 Caps",ARV,Pediatric,Efavirenz,Stocrin/Sustiva,200mg,Capsule,90
+50,"Efavirenz 200mg, capsule, 90 Caps",ARV,Pediatric,Efavirenz,Generic,200mg,Capsule,90
+51,"Efavirenz 200mg, scored tablets, 90 Tabs",ARV,Pediatric,Efavirenz,Generic,200mg,Tablet,90
+52,"Efavirenz 200mg, tablets, 30 Tabs",ARV,Pediatric,Efavirenz,Generic,200mg,Tablet,30
+53,"Efavirenz 30mg/ml [Stocrin/Sustiva], oral solution, Bottle, 180 ml",ARV,Pediatric,Efavirenz,Stocrin/Sustiva,30mg/ml,Oral solution,180
+54,"Efavirenz 50mg [Stocrin/Sustiva], capsule, 30 Caps",ARV,Pediatric,Efavirenz,Stocrin/Sustiva,50mg,Capsule,30
+55,"Efavirenz 50mg, capsule, 30 Caps",ARV,Pediatric,Efavirenz,Generic,50mg,Capsule,30
+56,"Efavirenz 600mg [Stocrin/Sustiva], tablets, 30 Tabs",ARV,Adult,Efavirenz,Stocrin/Sustiva,600mg,Tablet,30
+57,"Efavirenz 600mg, tablets, 30 Tabs",ARV,Adult,Efavirenz,Generic,600mg,Tablet,30
+58,"Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate 600/200/300mg [Atripla], tablets, 30 Tabs",ARV,Adult,Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate,Atripla,600/200/300mg,Tablet - FDC,30
+59,"Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate 600/200/300mg, tablets, 30 Tabs",ARV,Adult,Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate,Generic,600/200/300mg,Tablet - FDC,30
+60,"Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate 600/300/300mg, tablets, 30 Tabs",ARV,Adult,Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate,Generic,600/300/300mg,Tablet - FDC,30
+61,"Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg [Truvada], tablets, 30 Tabs",ARV,Adult,Emtricitabine/Tenofovir Disoproxil Fumarate,Truvada,300/200mg,Tablet - FDC,30
+62,"Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg, tablets, 30 Tabs",ARV,Adult,Emtricitabine/Tenofovir Disoproxil Fumarate,Generic,200/300mg,Tablet - FDC,30
+63,"Etravirine 100mg [Intelence], tablets, 120 Tabs",ARV,Adult,Etravirine,Intelence,100mg,Tablet,120
+64,"HIV 1/2, Bioline 3.0 Diluent, 25 Tests, Bottle x 5 ml",HRDT,HIV test - Ancillary,"HIV 1/2, Bioline 3.0 Diluent, 25 Tests",Bioline,,Test kit - Ancillary,1
+65,"HIV 1/2, Bioline 3.0 Kit, (no accessories), 30 Tests",HRDT,HIV test,"HIV 1/2, Bioline 3.0 Kit (no accessories)",Bioline,,Test kit,30
+66,"HIV 1/2, Bioline 3.0 Kit, 100 Tests",HRDT,HIV test,"HIV 1/2, Bioline 3.0 Kit",Bioline,,Test kit,100
+67,"HIV 1/2, Bioline 3.0 Kit, Lancets, Capillary pipets, Alcohol swabs included, 25 Tests",HRDT,HIV test,"HIV 1/2, Bioline 3.0 Kit, Lancets, Capillary pipets, Alcohol swabs included",Bioline,,Test kit,25
+68,"HIV 1/2, Bundi Rapid HIV Kit, 25 Tests",HRDT,HIV test,"HIV 1/2, Bundi Rapid HIV Kit",Bundi,,Test kit,1
+69,"HIV 1/2, Capillus HIV Kit, 100 Tests",HRDT,HIV test,"HIV 1/2, Capillus HIV Kit",Capillus,,Test kit,100
+70,"HIV 1/2, Clearview Complete Kit, 25 Tests",HRDT,HIV test,"HIV 1/2, Clearview Complete Kit",Clearview,,Test kit,25
+71,"HIV 1/2, Determine Complete HIV Kit, 100 Tests",HRDT,HIV test,"HIV 1/2, Determine Complete HIV Kit",Determine,,Test kit,100
+72,"HIV 1/2, Determine HIV Kit, without Lancets, 100 Tests",HRDT,HIV test,"HIV 1/2, Determine HIV Kit, without Lancets",Determine,,Test kit,100
+73,"HIV 1/2, Determine Kit without Lancets, Buffer or Caplillary Tubes, 100 Tests",HRDT,HIV test,"HIV 1/2, Determine Kit without Lancets, Buffer or Capillary Tubes, 100 Tests",Determine,,Test kit,100
+74,"HIV 1/2, DoubleCheck Gold Kit, 20 Tests",HRDT,HIV test,"HIV 1/2, DoubleCheck Gold Kit",DoubleCheck,,Test kit,20
+75,"HIV 1/2, DoubleCheck II Kit, 40 Tests",HRDT,HIV test,"HIV 1/2, DoubleCheck II Kit",DoubleCheck,,Test kit,40
+76,"HIV 1/2, Genie III Kit, 50 Tests",HRDT,HIV test,"HIV 1/2, Genie III Kit",Genie,,Test kit,50
+77,"HIV 1/2, HEXAGON Rapid HIV Kit, 100 Tests",HRDT,HIV test,"HIV 1/2, HEXAGON Rapid HIV Kit",Hexagon,,Test kit,100
+78,"HIV 1/2, INSTI HIV 1/2 Antibody Kit, 48 Tests",HRDT,HIV test,"HIV 1/2, INSTI HIV 1/2 Antibody Kit",INSTi,,Test kit,48
+79,"HIV 1/2, INSTI HIV Antibody Individual POC, 1 Test",HRDT,HIV test,"HIV 1/2, INSTI HIV Antibody Individual POC, 1 Test",INSTi,,Test kit,1
+80,"HIV 1/2, ImmunoComb II BiSpot EIA Kit, 36 Tests",HRDT,HIV test,"HIV 1/2, ImmunoComb II BiSpot EIA Kit",ImmunoComb,,Test kit,36
+81,"HIV 1/2, ImmunoComb TriSpot Ag - Ab Kit, 36 Tests",HRDT,HIV test,"HIV 1/2, ImmunoComb TriSpot Ag - Ab Kit",ImmunoComb,,Test kit,36
+82,"HIV 1/2, InstantChek HIV 1+2 Kit, 100 Tests",HRDT,HIV test,"HIV 1/2, InstantChek HIV 1+2 Kit",InstantCHEK,,Test kit,100
+83,"HIV 1/2, OraQuick Advance HIV Rapid Antibody Kit, 100 Tests",HRDT,HIV test,"HIV 1/2, OraQuick Advance HIV Rapid Antibody Kit",OraQuick,,Test kit,100
+84,"HIV 1/2, OraQuick Rapid Antibody Kit, 100 Tests",HRDT,HIV test,"HIV 1/2, OraQuick Rapid Antibody Kit",OraQuick,,Test kit,100
+85,"HIV 1/2, SKB Colloidal Gold, Diagnostic Kit Set, (includes lancet, transfer pipette & alcohol prep pad), 50 Tests",HRDT,HIV test,"HIV 1/2, Colloidal Gold, Diagnostic Kit Set (includes lancet, transfer pipette & alcohol prep pad)",Colloidal Gold,,Test kit,1
+86,"HIV 1/2, SKB Colloidal Gold, Diagnostic Kit, Antibody, 50 Tests",HRDT,HIV test,"HIV 1/2, Colloidal Gold, Diagnostic Kit, Antibody",Colloidal Gold,,Test kit,1
+87,"HIV 1/2, Stat-Pak Buffer Only, 20 Tests",HRDT,HIV test - Ancillary,"HIV 1/2, Stat-Pak Buffer Only",Stat-Pak,,Test kit - Ancillary,1
+88,"HIV 1/2, Stat-Pak Dipstick Assay Kit, 30 Tests",HRDT,HIV test,"HIV 1/2, Stat-Pak Dipstick Assay Kit",Stat-Pak,,Test kit,30
+89,"HIV 1/2, Stat-Pak HIV, Kit, 20 Tests",HRDT,HIV test,"HIV 1/2, Stat-Pak HIV, Kit",Stat-Pak,,Test kit,20
+90,"HIV 1/2, Uni-Gold HIV Kit, 20 Tests",HRDT,HIV test,"HIV 1/2, Uni-Gold HIV Kit",Uni-Gold,,Test kit,20
+91,"HIV 1/2, Visitect Kit, 25 Tests",HRDT,HIV test,"HIV 1/2, Visitect Kit",Visitect,,Test kit,25
+92,"HIV 1/2/O, First Response HIV 1-2.0, v.3.0 Cards Kit, 30 Tests",HRDT,HIV test,"HIV 1/2/O, First Response HIV 1-2.0, v.3.0 Cards Kit",First Response,,Test kit,30
+93,"HIV 2, New LAV Blot 2 HIV Kit, 18 Tests",HRDT,HIV test,"HIV 2, New LAV Blot 2 HIV Kit",LAV,,Test kit,18
+94,"HIV, Bioline HIV 1/2 3.0 Kit, [DON] 25 Tests",HRDT,HIV test,"HIV, Bioline HIV 1/2 3.0 Kit",Bioline,,Test kit,25
+95,"HIV, Lancet, Safety, for HIV Test kits, 100 Pcs",HRDT,HIV test - Ancillary,"HIV, Lancet, Safety, for HIV Test kits, 100 Pcs",Generic,,Test kit - Ancillary,100
+96,"HIV, Multispot HIV-1/HIV-2 Rapid Test Kit, 50 Tests",HRDT,HIV test,"HIV, Multispot HIV-1/HIV-2 Rapid Test Kit",Multispot,,Test kit,50
+97,"HIV, OraQuick Controls Kit, 3 Vials",HRDT,HIV test - Ancillary,"HIV, OraQuick Controls Kit, 3 Vials",OraQuick,,Test kit - Ancillary,1
+98,"HIV, Pepti-LAV 1|2 (HIV-1|2 Ab differenciation, Immuno-Blot)",HRDT,HIV test - Ancillary,"HIV, Pepti-LAV 1|2 (HIV-1|2 Ab differenciation, Immuno-Blot)",Pepti-LAV,,Test kit - Ancillary,1
+99,"HIV, Reveal G3 Rapid HIV-1 Antibody Test, 30 Tests",HRDT,HIV test,"HIV, Reveal G3 Rapid HIV-1 Antibody Test",Reveal,,Test kit,30
+100,"Indinavir 400mg [Crixivan], capsules, 180 Caps",ARV,Adult,Indinavir,Crixivan,400mg,Capsule,180
+101,"Lamivudine 10mg/ml [Epivir], oral solution, Bottle, 240 ml",ARV,Pediatric,Lamivudine,Epivir,10mg/ml,Oral solution,240
+102,"Lamivudine 10mg/ml, oral solution w/syringe, Bottle, 240 ml",ARV,Pediatric,Lamivudine,Generic,10mg/ml,Oral solution,240
+103,"Lamivudine 10mg/ml, oral solution, Bottle, 240 ml",ARV,Pediatric,Lamivudine,Generic,10mg/ml,Oral solution,240
+104,"Lamivudine 150mg [Epivir], tablets, 60 Tabs",ARV,Adult,Lamivudine,Epivir,150mg,Tablet,60
+105,"Lamivudine 150mg, tablets, 60 Tabs",ARV,Adult,Lamivudine,Generic,150mg,Tablet,60
+106,"Lamivudine 300mg, tablets, 30 Tabs",ARV,Adult,Lamivudine,Generic,300mg,Tablet,30
+107,"Lamivudine/Nevirapine/Stavudine 150/200/30mg, tablets, 60 Tabs",ARV,Adult,Lamivudine/Nevirapine/Stavudine,Generic,150/200/30mg,Tablet - FDC,60
+108,"Lamivudine/Nevirapine/Stavudine 150/200/40mg, tablets, 60 Tabs",ARV,Adult,Lamivudine/Nevirapine/Stavudine,Generic,150/200/40mg,Tablet - FDC,60
+109,"Lamivudine/Nevirapine/Stavudine 30/50/6mg, dispersible tablets, 60 Tabs",ARV,Pediatric,Lamivudine/Nevirapine/Stavudine,Generic,30/50/6mg,Chewable/dispersible tablet - FDC,60
+110,"Lamivudine/Nevirapine/Stavudine 60/100/12mg, dispersible tablets, 60 Tabs",ARV,Pediatric,Lamivudine/Nevirapine/Stavudine,Generic,60/100/12mg,Chewable/dispersible tablet - FDC,60
+111,"Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs",ARV,Adult,Lamivudine/Nevirapine/Zidovudine,Generic,150/300/200mg,Tablet - FDC,60
+112,"Lamivudine/Nevirapine/Zidovudine 30/50/60mg, [DON] dispersible tablets, 60 Tabs",ARV,Pediatric,Lamivudine/Nevirapine/Zidovudine,Generic,30/50/60mg,Chewable/dispersible tablet - FDC,60
+113,"Lamivudine/Nevirapine/Zidovudine 30/50/60mg, dispersible tablets, 60 Tabs",ARV,Pediatric,Lamivudine/Nevirapine/Zidovudine,Generic,30/50/60mg,Chewable/dispersible tablet - FDC,60
+114,"Lamivudine/Stavudine 150/30mg, tablets, 30 Tabs",ARV,Adult,Lamivudine/Stavudine,Generic,150/30mg,Tablet - FDC,30
+115,"Lamivudine/Stavudine 150/30mg, tablets, 60 Tabs",ARV,Adult,Lamivudine/Stavudine,Generic,150/30mg,Tablet - FDC,60
+116,"Lamivudine/Stavudine 30/6mg, dispersible tablets, 60 Tabs",ARV,Pediatric,Lamivudine/Stavudine,Generic,30/6mg,Chewable/dispersible tablet - FDC,60
+117,"Lamivudine/Stavudine 60/12mg, dispersible tablets, 60 Tabs",ARV,Pediatric,Lamivudine/Stavudine,Generic,60/12mg,Chewable/dispersible tablet - FDC,60
+118,"Lamivudine/Tenofovir Disoproxil Fumarate 300/300mg, tablets, 30 Tabs",ARV,Adult,Lamivudine/Tenofovir Disoproxil Fumarate,Generic,300/300mg,Tablet - FDC,30
+119,"Lamivudine/Zidovudine 150/300mg [Combivir], tablets, 60 Tabs",ARV,Adult,Lamivudine/Zidovudine,Combivir,150/300mg,Tablet - FDC,60
+120,"Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs",ARV,Adult,Lamivudine/Zidovudine,Generic,150/300mg,Tablet - FDC,60
+121,"Lamivudine/Zidovudine 30/60mg, dispersible tablets, 60 Tabs",ARV,Pediatric,Lamivudine/Zidovudine,Generic,30/60mg,Chewable/dispersible tablet - FDC,60
+122,"Lamivudine/Zidovudine 30/60mg, tablets, 60 Tabs",ARV,Pediatric,Lamivudine/Zidovudine,Generic,30/60mg,Tablet - FDC,60
+123,"Lamivudine/Zidovudine+Abacavir 150/300+300mg, tablets, co-blister, 60+60 Tabs",ARV,Adult,Lamivudine/Zidovudine+Abacavir,Generic,150/300+300mg,Tablet - FDC + co-blister,120
+124,"Lamivudine/Zidovudine+Efavirenz 150/300mg+600mg, tablets, co-blister 60+30 Tabs",ARV,Adult,Lamivudine/Zidovudine+Efavirenz,Generic,150/300mg+600mg,Tablet - FDC + co-blister,90
+125,"Lamivudine/Zidovudine+Nevirapine 150/300+200mg, tablets, co-blister, 60+60 Tabs",ARV,Adult,Lamivudine/Zidovudine+Nevirapine,Generic,150/300+200mg,Tablet - FDC + co-blister,120
+126,"Lopinavir/Ritonavir 100/25mg [Aluvia], tablets, 60 Tabs",ARV,Pediatric,Lopinavir/Ritonavir,Generic,100/25mg,Tablet,60
+127,"Lopinavir/Ritonavir 100/25mg, tablets, 60 Tabs",ARV,Pediatric,Lopinavir/Ritonavir,Generic,100/25mg,Tablet,60
+128,"Lopinavir/Ritonavir 133.3/33.3mg [Kaletra], capsules, cool, 2 x 90 Caps",ARV,Adult,Lopinavir/Ritonavir,Kaletra,133.3/33.3mg,Capsule,180
+129,"Lopinavir/Ritonavir 200/50mg [Aluvia], tablets, 120 Tabs",ARV,Adult,Lopinavir/Ritonavir,Aluvia,200/50mg,Tablet,120
+130,"Lopinavir/Ritonavir 200/50mg, [DON] tablets, 120 Tabs",ARV,Adult,Lopinavir/Ritonavir,Generic,200/50mg,Tablet,120
+131,"Lopinavir/Ritonavir 200/50mg, tablets, 120 Tabs",ARV,Adult,Lopinavir/Ritonavir,Generic,200/50mg,Tablet,120
+132,"Lopinavir/Ritonavir 80/20mg/ml [Kaletra], oral solution, cool, Bottle 5 x 60 ml",ARV,Pediatric,Lopinavir/Ritonavir,Kaletra,80/20mg/ml,Oral solution,300
+133,"Lopinavir/Ritonavir 80/20mg/ml [Kaletra], oral solution, cool, Bottle, 160 ml",ARV,Pediatric,Lopinavir/Ritonavir,Kaletra,80/20mg/ml,Oral solution,160
+134,"Malaria Antigen P.f , HRP2, Kit, 25 Tests",MRDT,Malaria,"Malaria Antigen P.f , HRP2, Kit",Generic,,Test kit,25
+135,"Malaria Antigen P.f Kit, 30 x 1 Test",MRDT,Malaria,"Malaria Antigen P.f Kit, 30 x 1 Test",Generic,,Test kit,30
+136,"Malaria Paramax-3 Kit, 25 Tests",MRDT,Malaria,Malaria Paramax-3 Kit,Paramax,,Test kit,25
+137,"Malaria, Antigen P.f., HRP2 CareStart Kit, 60 Tests",MRDT,Malaria,"Malaria, Antigen P.f., HRP2 CareStart Kit",CareStart,,Test kit,60
+138,"Mefloquine 250mg (as hydrochloride), tablets, 100 Tabs",ANTM,Malaria,Mefloquine (as hydrochloride),Generic,250mg,Tablet,100
+139,"Nelfinavir (as mesilate) 250mg [Viracept], tablets, 270 Tabs",ARV,Adult,Nelfinavir (as mesilate),Viracept,250mg,Tablet,270
+140,"Nelfinavir 50mg/g [Viracept], oral powder, 144g",ARV,Pediatric,Nelfinavir,Viracept,50mg/g,Oral powder,144
+141,"Nevirapine 10mg/ml [Viramune], oral suspension, Bottle, 240 ml",ARV,Pediatric,Nevirapine,Viramune,10mg/ml,Oral suspension,240
+142,"Nevirapine 10mg/ml, oral suspension w/syringe, Bottle, 100 ml",ARV,Pediatric,Nevirapine,Generic,10mg/ml,Oral suspension,100
+143,"Nevirapine 10mg/ml, oral suspension w/syringe, Bottle, 240 ml",ARV,Pediatric,Nevirapine,Generic,10mg/ml,Oral suspension,240
+144,"Nevirapine 10mg/ml, oral suspension, Bottle, 240 ml",ARV,Pediatric,Nevirapine,Generic,10mg/ml,Oral suspension,240
+145,"Nevirapine 200mg [Viramune], tablets, 60 Tabs",ARV,Adult,Nevirapine,Viramune,200mg,Tablet,60
+146,"Nevirapine 200mg, tablets, 60 Tabs",ARV,Adult,Nevirapine,Generic,200mg,Tablet,60
+147,"Nevirapine 50mg, dispersible tablets (tablets for oral suspension), 30 Tabs",ARV,Pediatric,Nevirapine,Generic,50mg,Chewable/dispersible tablet,30
+148,"Nevirapine 50mg, dispersible tablets, 60 Tabs",ARV,Pediatric,Nevirapine,Generic,50mg,Chewable/dispersible tablet,60
+149,"Primaquine 15mg base (as diphosphate), tablets, 1000 Tabs",ANTM,Malaria,Primaquine base (as diphosphate),Generic,15mg,Tablet,1000
+150,"Quinine 300mg (as sulfate), tablets, Blister 100 x 10 Tabs",ANTM,Malaria,Quinine (as sulfate),Generic,300mg,Tablet - blister,1000
+151,"Quinine 600mg/2ml (as dihydrochloride), injection, 2ml x 100 Ampules",ANTM,Malaria,Quinine (as dihydrochloride),Generic,600mg/2ml,Injection,100
+152,"Quinine sulphate 300mg, film coated tablet, 1000 Tabs",ANTM,Malaria,Quinine,Generic,300mg,Tablet,1000
+153,"Raltegravir 400mg [Isentress], tablets, 60 Tabs",ARV,Adult,Raltegravir,Isentress,400mg,Tablet,60
+154,"Ritonavir 100mg [Norvir], capsules, cool, 2 x 84 Caps",ARV,Adult,Ritonavir,Norvir,100mg,Capsule,168
+155,"Ritonavir 100mg [Norvir], capsules, cool, 4 x 84 Caps",ARV,Adult,Ritonavir,Norvir,100mg,Capsule,336
+156,"Ritonavir 100mg [Norvir], capsules, cool, 84 Caps",ARV,Adult,Ritonavir,Norvir,100mg,Capsule,84
+157,"Ritonavir 100mg [Norvir], film coated tablets, 30 Tabs",ARV,Adult,Ritonavir,Norvir,100mg,Tablet,30
+158,"Ritonavir 100mg [Norvir], film coated tablets, 60 Tabs",ARV,Adult,Ritonavir,Norvir,100mg,Tablet,60
+159,"Ritonavir 80mg/ml [Norvir], oral solution, cool, Bottle, 90 ml",ARV,Pediatric,Ritonavir,Norvir,80mg/ml,Oral solution,90
+160,"Saquinavir 200mg [Invirase], capsules, 270 Caps",ARV,Adult,Saquinavir,Invirase,200mg,Capsule,270
+161,"Saquinavir 500mg [Invirase], tablets, 120 Tabs",ARV,Adult,Saquinavir,Invirase,500mg,Tablet,120
+162,"Stavudine 15mg [Zerit], capsules, 60 Caps",ARV,Adult,Stavudine,Zerit,15mg,Capsule,60
+163,"Stavudine 15mg, capsules, 60 Caps",ARV,Adult,Stavudine,Generic,15mg,Capsule,60
+164,"Stavudine 1mg/ml [Zerit], powder for oral solution, Bottle, 200 ml",ARV,Pediatric,Stavudine,Zerit,1mg/ml,Powder for oral solution,200
+165,"Stavudine 1mg/ml, powder for oral solution w/syringe, 200 ml",ARV,Pediatric,Stavudine,Generic,1mg/ml,Powder for oral solution,200
+166,"Stavudine 1mg/ml, powder for oral solution, 200 ml",ARV,Pediatric,Stavudine,Generic,1mg/ml,Oral solution,200
+167,"Stavudine 20mg [Zerit], capsules, 60 Caps",ARV,Adult,Stavudine,Zerit,20mg,Capsule,60
+168,"Stavudine 20mg, capsules, 60 Caps",ARV,Adult,Stavudine,Generic,20mg,Capsule,60
+169,"Stavudine 30mg [Zerit], capsules, 60 Caps",ARV,Adult,Stavudine,Zerit,30mg,Capsule,60
+170,"Stavudine 30mg, capsules, 60 Caps",ARV,Adult,Stavudine,Generic,30mg,Capsule,60
+171,"Stavudine 40mg [Zerit], capsules, 60 Caps",ARV,Adult,Stavudine,Zerit,40mg,Capsule,60
+172,"Stavudine 40mg, capsules, 60 Caps",ARV,Adult,Stavudine,Generic,40mg,Capsule,60
+173,"Sulfadoxine/Pyrimethamine 500/25mg, tablets, 1000 Tabs",ANTM,Malaria,Sulfadoxine/Pyrimethamine,Generic,500/25mg,Tablet - FDC,1000
+174,"Sulfadoxine/Pyrimethamine 500/25mg, tablets, Blister 10 x 3 Tabs",ANTM,Malaria,Sulfadoxine/Pyrimethamine,Generic,500/25mg,Tablet - FDC + blister,30
+175,"Tenofovir Disoproxil Fumarate 300mg [Viread], tablets, 30 Tabs",ARV,Adult,Tenofovir Disoproxil Fumarate,Viread,300mg,Tablet,30
+176,"Tenofovir Disoproxil Fumarate 300mg, tablets, 30 Tabs",ARV,Adult,Tenofovir Disoproxil Fumarate,Generic,300mg,Tablet,30
+177,"Zidovudine 100mg [Retrovir], capsules, 100 Caps",ARV,Pediatric,Zidovudine,Retrovir,100mg,Capsule,100
+178,"Zidovudine 100mg, capsules, 100 Caps",ARV,Pediatric,Zidovudine,Generic,100mg,Capsule,100
+179,"Zidovudine 10mg/ml [Retrovir], oral solution, Bottle, 200 ml",ARV,Pediatric,Zidovudine,Retrovir,10mg/ml,Oral solution,200
+180,"Zidovudine 10mg/ml [Retrovir], solution for IV infusion injection, Vial 5 x 20 ml",ARV,Pediatric,Zidovudine,Retrovir,10mg/ml,Injection,5
+181,"Zidovudine 10mg/ml, oral solution w/syringe, Bottle, 240 ml",ARV,Pediatric,Zidovudine,Generic,10mg/ml,Oral solution,240
+182,"Zidovudine 10mg/ml, oral solution, Bottle, 240 ml",ARV,Pediatric,Zidovudine,Generic,10mg/ml,Oral solution,240
+183,"Zidovudine 300mg [Retrovir], tablets, 60 Tabs",ARV,Adult,Zidovudine,Retrovir,300mg,Tablet,60
+184,"Zidovudine 300mg, tablets, 60 Tabs",ARV,Adult,Zidovudine,Generic,300mg,Tablet,60

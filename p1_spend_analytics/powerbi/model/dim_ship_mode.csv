@@ -1,0 +1,6 @@
+ship_mode_key,shipment_mode
+1,Air
+2,Air Charter
+3,Ocean
+4,Truck
+5,Unknown

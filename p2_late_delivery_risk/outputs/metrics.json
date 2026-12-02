@@ -1,0 +1,141 @@
+{
+  "naive_mode_rate": {
+    "pr_auc": 0.7861,
+    "roc_auc": 0.7443,
+    "threshold": 0.4001,
+    "precision": 0.5745,
+    "recall": 1.0,
+    "f1": 0.7297,
+    "accuracy": 0.5745,
+    "brier": 0.188,
+    "capacity_30pct": {
+      "precision": 0.9014,
+      "recall": 0.4707
+    },
+    "capacity_50pct": {
+      "precision": 0.7533,
+      "recall": 0.6556
+    },
+    "confusion": {
+      "tn": 0,
+      "fp": 5353,
+      "fn": 0,
+      "tp": 7227
+    }
+  },
+  "rule_mode_cutoff": {
+    "pr_auc": 0.8032,
+    "roc_auc": 0.7758,
+    "threshold": 0.4001,
+    "precision": 0.5899,
+    "recall": 1.0,
+    "f1": 0.742,
+    "accuracy": 0.6006,
+    "brier": 0.1739,
+    "capacity_30pct": {
+      "precision": 0.9179,
+      "recall": 0.4793
+    },
+    "capacity_50pct": {
+      "precision": 0.7733,
+      "recall": 0.673
+    },
+    "confusion": {
+      "tn": 328,
+      "fp": 5025,
+      "fn": 0,
+      "tp": 7227
+    }
+  },
+  "logistic_regression": {
+    "pr_auc": 0.8414,
+    "roc_auc": 0.7529,
+    "threshold": 0.319,
+    "precision": 0.5777,
+    "recall": 0.9892,
+    "f1": 0.7294,
+    "accuracy": 0.5783,
+    "brier": 0.1876,
+    "capacity_30pct": {
+      "precision": 0.8998,
+      "recall": 0.4699
+    },
+    "capacity_50pct": {
+      "precision": 0.7623,
+      "recall": 0.6635
+    },
+    "confusion": {
+      "tn": 126,
+      "fp": 5227,
+      "fn": 78,
+      "tp": 7149
+    }
+  },
+  "lightgbm": {
+    "pr_auc": 0.8599,
+    "roc_auc": 0.7797,
+    "threshold": 0.3643,
+    "precision": 0.6027,
+    "recall": 0.9541,
+    "f1": 0.7387,
+    "accuracy": 0.6122,
+    "brier": 0.1749,
+    "capacity_30pct": {
+      "precision": 0.9205,
+      "recall": 0.4807
+    },
+    "capacity_50pct": {
+      "precision": 0.7777,
+      "recall": 0.6769
+    },
+    "confusion": {
+      "tn": 807,
+      "fp": 4546,
+      "fn": 332,
+      "tp": 6895
+    }
+  },
+  "within_uncertain_modes": {
+    "Standard Class": {
+      "orders": 7508,
+      "late_rate": 0.3957,
+      "lightgbm_roc_auc": 0.5112,
+      "logistic_roc_auc": 0.5096
+    },
+    "Second Class": {
+      "orders": 2470,
+      "late_rate": 0.8024,
+      "lightgbm_roc_auc": 0.4992,
+      "logistic_roc_auc": 0.4872
+    }
+  },
+  "base_rate_test": 0.5745,
+  "rule_cells_train_late_rate": {
+    "First Class": 1.0,
+    "Same Day": 0.0,
+    "Same Day (after 12:00)": 1.0,
+    "Second Class": 0.8008,
+    "Standard Class": 0.4001
+  },
+  "split": {
+    "train": {
+      "orders": 44027,
+      "from": "2015-01-01",
+      "to": "2017-03-16",
+      "late_rate": 0.5733
+    },
+    "valid": {
+      "orders": 6290,
+      "from": "2017-03-16",
+      "to": "2017-07-10",
+      "late_rate": 0.5695
+    },
+    "test": {
+      "orders": 12580,
+      "from": "2017-07-10",
+      "to": "2018-01-31",
+      "late_rate": 0.5745
+    }
+  },
+  "lightgbm_best_iteration": 190
+}

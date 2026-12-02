@@ -1,0 +1,49 @@
+item_description,product_group,lines,actual_spend_usd,savings_usd,savings_pct,usual_best_price_vendor
+"Efavirenz 600mg, tablets, 30 Tabs",ARV,242,39926550.51,3719141.77,9.31,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES)
+"Lopinavir/Ritonavir 200/50mg [Aluvia], tablets, 120 Tabs",ARV,70,9927809.47,2810436.44,28.31,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV)
+"HIV 1/2, Determine Complete HIV Kit, 100 Tests",HRDT,297,67480554.7,1963701.98,2.91,"Orgenics, Ltd"
+"Tenofovir Disoproxil Fumarate 300mg, tablets, 30 Tabs",ARV,147,33133659.2,1655532.15,5.0,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES)
+"Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate 600/300/300mg, tablets, 30 Tabs",ARV,89,32285751.51,1316713.7,4.08,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES)
+"Nevirapine 200mg, tablets, 60 Tabs",ARV,169,14793819.63,1057018.17,7.14,Aurobindo Pharma Limited
+"Lamivudine/Tenofovir Disoproxil Fumarate 300/300mg, tablets, 30 Tabs",ARV,55,13644759.57,912411.5,6.69,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES)
+"Lopinavir/Ritonavir 80/20mg/ml [Kaletra], oral solution, cool, Bottle 5 x 60 ml",ARV,116,2311565.85,772405.13,33.41,S. BUYS WHOLESALER
+"Lamivudine 150mg, tablets, 60 Tabs",ARV,156,19510722.13,684909.15,3.51,Aurobindo Pharma Limited
+"Zidovudine 300mg, tablets, 60 Tabs",ARV,97,10899162.79,547717.95,5.03,Aurobindo Pharma Limited
+"Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs",ARV,117,14069015.76,407625.28,2.9,Aurobindo Pharma Limited
+"Abacavir 300mg, tablets, 60 Tabs",ARV,94,4056109.3,341585.12,8.42,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES)
+"Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate 600/200/300mg, tablets, 30 Tabs",ARV,6,1473012.55,258898.94,17.58,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES)
+"Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs",ARV,99,26492883.41,249076.33,0.94,Aurobindo Pharma Limited
+"Stavudine 30mg, capsules, 60 Caps",ARV,37,740129.65,177642.47,24.0,Aurobindo Pharma Limited
+"Saquinavir 200mg [Invirase], capsules, 270 Caps",ARV,10,595413.73,170379.63,28.62,S. BUYS WHOLESALER
+"Abacavir 20mg/ml [Ziagen], oral solution, Bottle, 240 ml",ARV,12,3157680.0,74242.62,2.35,GLAXOSMITHKLINE EXPORT LIMITED
+"Lopinavir/Ritonavir 200/50mg, tablets, 120 Tabs",ARV,17,4011436.4,54953.29,1.37,CIPLA LIMITED
+"Tenofovir Disoproxil Fumarate 300mg [Viread], tablets, 30 Tabs",ARV,12,369672.56,33768.69,9.13,S. BUYS WHOLESALER
+"Atazanavir/Ritonavir 300/100mg, tablets, 30 Tabs",ARV,23,3080769.0,32217.0,1.05,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES)
+"Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg, tablets, 30 Tabs",ARV,25,2386505.27,31547.5,1.32,Aurobindo Pharma Limited
+"Efavirenz 200mg, capsule, 90 Caps",ARV,25,95202.53,23418.93,24.6,S. BUYS WHOLESALER
+"Didanosine EC 400mg [Videx EC], delayed-release capsules, Blister 3 x 10 Caps",ARV,21,817353.69,19082.9,2.33,BRISTOL-MYERS SQUIBB
+"Lamivudine/Stavudine 150/30mg, tablets, 60 Tabs",ARV,4,92876.36,13412.99,14.44,STRIDES ARCOLAB LIMITED
+"Lamivudine/Nevirapine/Stavudine 150/200/30mg, tablets, 60 Tabs",ARV,6,517200.03,11582.43,2.24,CIPLA LIMITED
+"Lamivudine/Nevirapine/Zidovudine 30/50/60mg, dispersible tablets, 60 Tabs",ARV,15,2088687.45,10997.45,0.53,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES)
+"Atazanavir 300mg, capsules, 30 Caps",ARV,4,175395.0,10170.0,5.8,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES)
+"Lopinavir/Ritonavir 133.3/33.3mg [Kaletra], capsules, cool, 2 x 90 Caps",ARV,5,92659.3,8711.51,9.4,S. BUYS WHOLESALER
+"Raltegravir 400mg [Isentress], tablets, 60 Tabs",ARV,31,241216.83,8670.8,3.59,MERCK SHARP & DOHME IDEA GMBH (FORMALLY MERCK SHARP & DOHME B.V.)
+"Efavirenz 50mg, capsule, 30 Caps",ARV,39,228405.01,7662.58,3.35,Aurobindo Pharma Limited
+"Zidovudine 300mg [Retrovir], tablets, 60 Tabs",ARV,7,74036.5,6947.45,9.38,S. BUYS WHOLESALER
+"Darunavir 300mg [Prezista], tablets, 120 Tabs",ARV,8,99262.86,5905.58,5.95,ASPEN PHARMACARE
+"Atazanavir 150mg [Reyataz], capsules, 60 Caps",ARV,8,14796.25,5048.37,34.12,PHARMACY DIRECT
+"Darunavir 600mg [Prezista], tablets, 60 Tabs",ARV,10,57553.46,3414.48,5.93,JANSSEN SCIENCES IRELAND UC (FORMERLY JANSSEN R&D IRELAND)
+"Stavudine 30mg [Zerit], capsules, 60 Caps",ARV,6,36148.5,3067.36,8.49,S. BUYS WHOLESALER
+"Lamivudine 150mg [Epivir], tablets, 60 Tabs",ARV,6,64810.0,2713.0,4.19,S. BUYS WHOLESALER
+"Lopinavir/Ritonavir 100/25mg [Aluvia], tablets, 60 Tabs",ARV,24,489841.11,2271.55,0.46,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV)
+"Lamivudine/Zidovudine 30/60mg, dispersible tablets, 60 Tabs",ARV,5,49193.96,1861.25,3.78,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES)
+"Didanosine 400mg, delayed-release capsules, 30 Caps",ARV,24,39954.08,1792.62,4.49,Aurobindo Pharma Limited
+"Didanosine EC 250mg [Videx EC], delayed-release capsules, Blister 3 x 10 Caps",ARV,13,491344.31,1624.8,0.33,S. BUYS WHOLESALER
+"Didanosine 250mg, delayed-release capsules, 30 Caps",ARV,23,48233.69,1093.65,2.27,Aurobindo Pharma Limited
+"Efavirenz 200mg [Stocrin/Sustiva], capsule, 90 Caps",ARV,5,10796.0,798.33,7.39,S. BUYS WHOLESALER
+"Lamivudine 10mg/ml [Epivir], oral solution, Bottle, 240 ml",ARV,4,15031.2,637.33,4.24,S. BUYS WHOLESALER
+"Lamivudine 10mg/ml, oral solution, Bottle, 240 ml",ARV,11,53272.72,461.16,0.87,Aurobindo Pharma Limited
+"Zidovudine 10mg/ml, oral solution, Bottle, 240 ml",ARV,5,15628.0,302.95,1.94,Aurobindo Pharma Limited
+"Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg [Truvada], tablets, 30 Tabs",ARV,7,12479.7,255.49,2.05,S. BUYS WHOLESALER
+"Didanosine 25mg [Videx], chewable tablets, 60 Tabs",ARV,22,35826.52,203.5,0.57,BRISTOL-MYERS SQUIBB
+"Stavudine 20mg [Zerit], capsules, 60 Caps",ARV,4,1834.1,118.78,6.48,S. BUYS WHOLESALER

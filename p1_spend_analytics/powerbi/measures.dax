@@ -1,0 +1,89 @@
+// ============================================================================
+// DAX measures for the Procurement Spend dashboard.
+// Create a blank table named _Measures (Home > Enter data > OK), then add each
+// measure below to it. Tables come from powerbi/model/*.csv (see BUILD_GUIDE.md).
+// ============================================================================
+
+// ---------- Spend ----------
+Spend = SUM ( fact_shipment_line[line_value_usd] )
+
+Supplier Spend =
+CALCULATE ( [Spend], dim_vendor[is_rdc_pseudo] = 0 )
+
+RDC Channel Spend =
+CALCULATE ( [Spend], dim_vendor[is_rdc_pseudo] = 1 )
+
+Line Items = COUNTROWS ( fact_shipment_line )
+
+Spend Share of Total =
+DIVIDE ( [Spend], CALCULATE ( [Spend], ALL ( dim_vendor ), ALL ( dim_product ), ALL ( dim_country ) ) )
+
+// ---------- Freight ----------
+// Only lines where freight is known count in the denominator, so unknown-freight
+// lines do not dilute the ratio.
+Freight USD =
+SUM ( fact_shipment_line[freight_alloc_usd] )
+
+Value With Known Freight =
+CALCULATE (
+    [Spend],
+    NOT ISBLANK ( fact_shipment_line[freight_alloc_usd] )
+)
+
+Freight % of Value =
+DIVIDE ( [Freight USD], [Value With Known Freight] )
+
+Freight Coverage % =
+DIVIDE ( [Value With Known Freight], [Spend] )
+
+// ---------- Delivery performance ----------
+On-Time Lines =
+CALCULATE ( [Line Items], fact_shipment_line[on_time] = 1 )
+
+On-Time Delivery % =
+DIVIDE ( [On-Time Lines], [Line Items] )
+
+Avg Days Late (late lines) =
+CALCULATE (
+    AVERAGE ( fact_shipment_line[delivery_delay_days] ),
+    fact_shipment_line[delivery_delay_days] > 0
+)
+
+OTD vs Portfolio (pp) =
+[On-Time Delivery %]
+    - CALCULATE ( [On-Time Delivery %], ALL ( dim_vendor ) )
+
+// ---------- Price ----------
+// Volume-weighted pack price for whatever is in filter context (vendor/item/year).
+Wavg Pack Price =
+DIVIDE ( [Spend], SUM ( fact_shipment_line[quantity_packs] ) )
+
+// Use with dim_product[item_description] on rows and dim_vendor on columns,
+// filtered to one year, to see the cross-vendor spread.
+Min Vendor Price (item) =
+MINX (
+    FILTER ( VALUES ( dim_vendor[vendor_name] ), [Wavg Pack Price] > 0 ),
+    [Wavg Pack Price]
+)
+
+Max Vendor Price (item) =
+MAXX ( VALUES ( dim_vendor[vendor_name] ), [Wavg Pack Price] )
+
+Price Spread % =
+DIVIDE ( [Max Vendor Price (item)] - [Min Vendor Price (item)], [Min Vendor Price (item)] )
+
+// ---------- Savings ----------
+// fact_shipment_line[savings_usd] / [best_pack_price] are filled by build_db.py from
+// the SQL view v_savings_line; blank = line has no same-item, same-year competitor.
+Savings Opportunity USD = SUM ( fact_shipment_line[savings_usd] )
+
+Benchmarked Spend =
+CALCULATE ( [Spend], NOT ISBLANK ( fact_shipment_line[best_pack_price] ) )
+
+Savings % =
+DIVIDE ( [Savings Opportunity USD], [Benchmarked Spend] )
+
+Savings Headline =
+"If each item had been bought at the best observed vendor price that year, spend falls by $"
+    & FORMAT ( [Savings Opportunity USD] / 1e6, "#,0.0" ) & "M ("
+    & FORMAT ( [Savings %], "0.0%" ) & " of benchmarked spend)"

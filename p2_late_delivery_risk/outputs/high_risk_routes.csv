@@ -1,0 +1,29 @@
+shipping_mode,market,order_region,orders,mean_risk,flagged,actual_late_rate,sales
+First Class,Pacific Asia,South Asia,167,0.9968,167,1.0,42498.7807
+First Class,Pacific Asia,Eastern Asia,195,0.9968,195,1.0,45204.3407
+First Class,Pacific Asia,Southeast Asia,242,0.9968,242,1.0,54296.5711
+First Class,Europe,Western Europe,665,0.9967,665,1.0,375771.5359
+First Class,Pacific Asia,Oceania,208,0.9967,208,1.0,41998.3607
+First Class,Europe,Southern Europe,213,0.9967,213,1.0,136503.4022
+First Class,Europe,Northern Europe,210,0.9967,210,1.0,106145.9718
+Second Class,Pacific Asia,Eastern Asia,235,0.8258,235,0.8128,57681.641
+Second Class,Pacific Asia,Oceania,272,0.808,272,0.7831,53543.3308
+Second Class,Europe,Western Europe,808,0.8047,808,0.797,464408.5778
+Second Class,Pacific Asia,South Asia,219,0.7995,219,0.8037,49326.1809
+Second Class,Pacific Asia,Southeast Asia,346,0.7939,346,0.8064,80870.4613
+Second Class,Europe,Northern Europe,292,0.7895,292,0.8048,182608.6327
+Second Class,Europe,Southern Europe,298,0.7864,298,0.8188,147900.5726
+Same Day,Pacific Asia,South Asia,65,0.5872,39,0.6,11146.5302
+Same Day,Pacific Asia,Oceania,93,0.5577,53,0.5699,13950.7003
+Same Day,Europe,Southern Europe,91,0.5511,51,0.5604,52218.801
+Same Day,Pacific Asia,Eastern Asia,69,0.5165,36,0.5217,17351.9503
+Same Day,Pacific Asia,Southeast Asia,73,0.5154,38,0.5205,14680.1203
+Same Day,Europe,Western Europe,211,0.513,109,0.5166,118356.5219
+Same Day,Europe,Northern Europe,100,0.4759,48,0.48,47339.5607
+Standard Class,Pacific Asia,Oceania,794,0.4257,791,0.4005,171148.0431
+Standard Class,Pacific Asia,Southeast Asia,1012,0.4206,958,0.4091,226167.0837
+Standard Class,Europe,Western Europe,2491,0.4164,2321,0.4006,1440118.6216
+Standard Class,Pacific Asia,Eastern Asia,753,0.4145,734,0.405,183394.573
+Standard Class,Pacific Asia,South Asia,637,0.4041,597,0.3846,142844.9524
+Standard Class,Europe,Northern Europe,932,0.3935,670,0.3948,540188.8985
+Standard Class,Europe,Southern Europe,889,0.3831,627,0.3633,497447.2074

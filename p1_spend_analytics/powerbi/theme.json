@@ -1,0 +1,18 @@
+{
+  "name": "Procurement Analytics",
+  "dataColors": ["#1F5C99", "#E07B39", "#3A9E8F", "#8A6BBE", "#C9A227", "#C2485C", "#5B7D8C", "#7FA650"],
+  "background": "#FFFFFF",
+  "foreground": "#1B2733",
+  "tableAccent": "#1F5C99",
+  "good": "#3A9E8F",
+  "neutral": "#C9A227",
+  "bad": "#C2485C",
+  "maximum": "#1F5C99",
+  "center": "#C9D7E6",
+  "minimum": "#F4F7FA",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#1B2733" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#4A5866" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#1B2733" }
+  }
+}

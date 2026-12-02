@@ -1,0 +1,295 @@
+<title>SCMS Procurement Spend</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: filter bar on top, KPI strip, then a two-column grid of panels that stacks on phones. */
+:root {
+  --bg: #f5f7f9; --panel: #ffffff; --line: #dfe4ea; --grid: #eceff3;
+  --fg: #16212c; --fg2: #4d5a67; --fg3: #7b8794;
+  --s1: #2a78d6; --s1soft: #cde2fb; --s2: #eb6834; --s3: #1baf7a;
+  --good: #0ca30c; --warn: #b97d00; --crit: #d03b3b;
+  --display: "Barlow Semi Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "Public Sans", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12171c; --panel: #1a2026; --line: #2b333b; --grid: #232a31;
+  --fg: #eef1f4; --fg2: #b4bec8; --fg3: #8592a0;
+  --s1: #3987e5; --s1soft: #1c5cab; --s2: #d95926; --s3: #199e70;
+  --good: #0ca30c; --warn: #fab219; --crit: #e66767; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #12171c; --panel: #1a2026; --line: #2b333b; --grid: #232a31;
+  --fg: #eef1f4; --fg2: #b4bec8; --fg3: #8592a0;
+  --s1: #3987e5; --s1soft: #1c5cab; --s2: #d95926; --s3: #199e70;
+  --good: #0ca30c; --warn: #fab219; --crit: #e66767; color-scheme: dark; }
+body { background: var(--bg); color: var(--fg); font: 14px/1.5 var(--body); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 20px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 16px; }
+header h1 { font: 700 28px/1.1 var(--display); margin: 0; letter-spacing: .2px; text-wrap: balance; }
+header p { margin: 4px 0 0; color: var(--fg2); max-width: 72ch; }
+.filters { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: end; padding: 12px 14px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.filters label { display: grid; gap: 3px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--fg3); }
+select, button { font: 14px var(--body); color: var(--fg); background: var(--bg); border: 1px solid var(--line);
+  border-radius: 6px; padding: 6px 8px; }
+button { cursor: pointer; } button:hover { border-color: var(--s1); }
+select:focus-visible, button:focus-visible { outline: 2px solid var(--s1); outline-offset: 1px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { border: 0; border-radius: 0; background: var(--panel); }
+.seg button[aria-pressed="true"] { background: var(--s1); color: #fff; }
+.kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; min-width: 0; }
+.kpi .l { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--fg3); }
+.kpi .v { font: 700 30px/1.15 var(--display); font-variant-numeric: tabular-nums; }
+.kpi .s { font-size: 12px; color: var(--fg2); }
+.kpi.hl { border-color: var(--s2); }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; min-width: 0; }
+.panel.wide { grid-column: 1 / -1; }
+.panel h2 { font: 600 18px/1.2 var(--display); margin: 0; }
+.panel .sub { color: var(--fg3); font-size: 12px; margin: 2px 0 10px; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { fill: var(--fg2); font: 11px var(--body); font-variant-numeric: tabular-nums; }
+svg .val { fill: var(--fg); font-weight: 600; }
+svg .gridl { stroke: var(--grid); stroke-width: 1; }
+svg .axis { stroke: var(--line); }
+.hit { cursor: default; }
+.hit:hover rect.bar, .hit:hover circle { opacity: .8; }
+.tbl-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 13px; }
+th { text-align: left; font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--fg3);
+  border-bottom: 1px solid var(--line); padding: 6px 8px; white-space: nowrap; }
+td { border-bottom: 1px solid var(--grid); padding: 6px 8px; vertical-align: middle; }
+td.n, th.n { text-align: right; white-space: nowrap; }
+.inbar { height: 8px; background: var(--s1); border-radius: 0 4px 4px 0; min-width: 2px; }
+.pill { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px;
+  border: 1px solid currentColor; }
+.pill.good { color: var(--good); } .pill.warn { color: var(--warn); } .pill.crit { color: var(--crit); }
+.note { color: var(--fg2); font-size: 13px; max-width: 80ch; }
+.note strong { color: var(--fg); }
+#tip { position: fixed; pointer-events: none; z-index: 20; background: var(--fg); color: var(--bg); font-size: 12px;
+  padding: 6px 9px; border-radius: 6px; max-width: 280px; line-height: 1.4; }
+footer { color: var(--fg3); font-size: 12px; }
+@media (max-width: 900px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 420px) { .kpi .v { font-size: 24px; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>SCMS Procurement Spend</h1>
+    <p>USAID Supply Chain Management System, 10,324 delivered line items of HIV and malaria medicines and test kits, 43 countries, 2006–2015.
+      Spend, supplier service level, freight cost and a price-benchmark savings estimate.</p>
+  </header>
+
+  <div class="filters" role="group" aria-label="Filters">
+    <label for="yFrom">From year<select id="yFrom"></select></label>
+    <label for="yTo">To year<select id="yTo"></select></label>
+    <label for="grp">Product group<select id="grp"></select></label>
+    <label>Channel
+      <span class="seg" id="chan">
+        <button type="button" data-v="all" aria-pressed="true">All</button>
+        <button type="button" data-v="direct" aria-pressed="false">Direct suppliers</button>
+        <button type="button" data-v="rdc" aria-pressed="false">RDC warehouse</button>
+      </span>
+    </label>
+    <button type="button" id="reset">Reset filters</button>
+  </div>
+
+  <section class="kpis" aria-label="Key figures">
+    <div class="kpi"><div class="l">Spend</div><div class="v" id="kSpend"></div><div class="s" id="kSpendS"></div></div>
+    <div class="kpi"><div class="l">Direct supplier spend</div><div class="v" id="kDirect"></div><div class="s" id="kDirectS"></div></div>
+    <div class="kpi"><div class="l">On-time delivery</div><div class="v" id="kOtd"></div><div class="s" id="kOtdS"></div></div>
+    <div class="kpi"><div class="l">Freight % of value</div><div class="v" id="kFr"></div><div class="s" id="kFrS"></div></div>
+    <div class="kpi hl"><div class="l">Savings opportunity</div><div class="v" id="kSav"></div><div class="s" id="kSavS"></div></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel"><h2>Spend by year</h2><div class="sub">USD, by scheduled delivery year</div><div id="cYear"></div></section>
+    <section class="panel"><h2>On-time delivery by year</h2><div class="sub">Share of lines delivered on or before the scheduled date</div><div id="cOtd"></div></section>
+
+    <section class="panel wide"><h2>Supplier scorecard</h2>
+      <div class="sub">Top 12 direct suppliers by spend. The RDC warehouse is a channel, not a supplier, so it is left out.</div>
+      <div class="tbl-wrap"><table id="tVendor"></table></div></section>
+
+    <section class="panel"><h2>Spend by product group</h2><div class="sub">ARV = antiretrovirals, HRDT = HIV rapid tests, ANTM/ACT = antimalarials, MRDT = malaria rapid tests</div><div id="cGroup"></div></section>
+    <section class="panel"><h2>Freight cost as % of value</h2><div class="sub">By shipment mode; only lines with known freight</div><div id="cMode"></div></section>
+
+    <section class="panel wide"><h2>Top countries by spend</h2><div class="sub">With freight share and on-time rate</div><div class="tbl-wrap"><table id="tCountry"></table></div></section>
+
+    <section class="panel wide"><h2>Savings opportunity by item</h2>
+      <div class="sub">If each line had been bought at the best observed vendor price for the same item in the same year. Direct-supplier lines with at least two competing vendors only.</div>
+      <div id="cSav"></div></section>
+
+    <section class="panel"><h2>How robust is the savings figure?</h2>
+      <div class="sub">Whole dataset, fixed (not filtered)</div>
+      <div class="tbl-wrap"><table id="tSens"></table></div>
+      <p class="note">Ignoring time inflates the estimate because ARV prices fell every year. Matching INCO terms is the strictest like-for-like view. The <strong>headline uses same item and same year</strong>.</p>
+    </section>
+    <section class="panel"><h2>Widest price spreads</h2>
+      <div class="sub">Same item, same year, across vendors (item-years over $1M)</div>
+      <div class="tbl-wrap"><table id="tPv"></table></div></section>
+  </div>
+  <footer>Data: USAID SCMS Delivery History Dataset (public domain). Pipeline: pandas → SQLite star schema → SQL views. All figures in USD as recorded.</footer>
+</div>
+<div id="tip" hidden></div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const D = DATA.dict, R = DATA.rows, RDC = D.rdc;
+const $ = id => document.getElementById(id);
+const fmtM = v => "$" + (Math.abs(v) >= 1e9 ? (v / 1e9).toFixed(2) + "B" : Math.abs(v) >= 1e6 ? (v / 1e6).toFixed(1) + "M" : (v / 1e3).toFixed(0) + "K");
+const pct = (v, d = 1) => (v * 100).toFixed(d) + "%";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const years = [...new Set(R.map(r => r[5]))].sort();
+const state = { from: years[0], to: years[years.length - 1], grp: -1, chan: "all" };
+
+// ---------- filters ----------
+for (const id of ["yFrom", "yTo"]) $(id).innerHTML = years.map(y => `<option>${y}</option>`).join("");
+$("grp").innerHTML = `<option value="-1">All groups</option>` + D.g.map((g, i) => `<option value="${i}">${g}</option>`).join("");
+function syncControls() {
+  $("yFrom").value = state.from; $("yTo").value = state.to; $("grp").value = state.grp;
+  document.querySelectorAll("#chan button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === state.chan));
+}
+$("yFrom").onchange = e => { state.from = +e.target.value; if (state.from > state.to) state.to = state.from; render(); };
+$("yTo").onchange = e => { state.to = +e.target.value; if (state.to < state.from) state.from = state.to; render(); };
+$("grp").onchange = e => { state.grp = +e.target.value; render(); };
+document.querySelectorAll("#chan button").forEach(b => b.onclick = () => { state.chan = b.dataset.v; render(); });
+$("reset").onclick = () => { Object.assign(state, { from: years[0], to: years[years.length - 1], grp: -1, chan: "all" }); render(); };
+
+function filtered() {
+  return R.filter(r => r[5] >= state.from && r[5] <= state.to && (state.grp < 0 || r[2] === state.grp) &&
+    (state.chan === "all" || (state.chan === "rdc") === (r[0] === RDC)));
+}
+function agg(rows, keyFn) {
+  const m = new Map();
+  for (const r of rows) {
+    const k = keyFn(r); let a = m.get(k);
+    if (!a) m.set(k, a = { n: 0, val: 0, frVal: 0, fr: 0, ot: 0, late: 0, lateDays: 0, sav: 0, bench: 0 });
+    a.n++; a.val += r[6]; a.ot += r[8];
+    if (r[7] !== null) { a.fr += r[7]; a.frVal += r[6]; }
+    if (r[9] > 0) { a.late++; a.lateDays += r[9]; }
+    if (r[10] !== null) { a.sav += r[10]; a.bench += r[6]; }
+  }
+  return m;
+}
+
+// ---------- tooltip ----------
+const tip = $("tip");
+document.addEventListener("pointermove", e => {
+  const t = e.target.closest("[data-tip]");
+  if (!t) { tip.hidden = true; return; }
+  tip.innerHTML = t.dataset.tip; tip.hidden = false;
+  const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8);
+  tip.style.left = x + "px"; tip.style.top = (e.clientY + 14) + "px";
+});
+
+// ---------- charts ----------
+function niceMax(v) { const p = Math.pow(10, Math.floor(Math.log10(v || 1))); for (const m of [1, 2, 2.5, 5, 10]) if (m * p >= v) return m * p; }
+function columns(el, items, { fmt, color = "var(--s1)", max }) {
+  const W = 560, H = 230, L = 52, B = 24, T = 14, iw = W - L - 8, ih = H - B - T;
+  const top = max ?? niceMax(Math.max(...items.map(d => d.v), 0));
+  const bw = iw / items.length, gap = Math.max(2, bw * .25);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(el.dataset.label || "chart")}">`;
+  for (let i = 0; i <= 4; i++) { const y = T + ih - ih * i / 4;
+    s += `<line class="gridl" x1="${L}" x2="${W - 8}" y1="${y}" y2="${y}"/><text x="${L - 6}" y="${y + 4}" text-anchor="end">${fmt(top * i / 4)}</text>`; }
+  items.forEach((d, i) => {
+    const h = top ? ih * d.v / top : 0, x = L + i * bw + gap / 2, w = bw - gap, y = T + ih - h, r = Math.min(4, w / 2, h);
+    s += `<g class="hit" data-tip="${esc(d.tip)}"><rect x="${L + i * bw}" y="${T}" width="${bw}" height="${ih}" fill="transparent"/>` +
+      `<path class="bar" d="M${x},${T + ih} V${y + r} q0,-${r} ${r},-${r} H${x + w - r} q${r},0 ${r},${r} V${T + ih} Z" fill="${color}"/></g>` +
+      `<text x="${x + w / 2}" y="${H - 6}" text-anchor="middle">${esc(d.k)}</text>`;
+  });
+  el.innerHTML = s + `<line class="axis" x1="${L}" x2="${W - 8}" y1="${T + ih}" y2="${T + ih}"/></svg>`;
+}
+function line(el, items, { lo, hi, fmt }) {
+  const W = 560, H = 230, L = 46, B = 24, T = 14, iw = W - L - 20, ih = H - B - T;
+  const X = i => L + 10 + (items.length > 1 ? iw * i / (items.length - 1) : iw / 2), Y = v => T + ih - ih * (v - lo) / (hi - lo);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="On-time delivery by year">`;
+  for (let i = 0; i <= 4; i++) { const v = lo + (hi - lo) * i / 4, y = Y(v);
+    s += `<line class="gridl" x1="${L}" x2="${W - 8}" y1="${y}" y2="${y}"/><text x="${L - 6}" y="${y + 4}" text-anchor="end">${fmt(v)}</text>`; }
+  const pts = items.map((d, i) => `${X(i)},${Y(d.v)}`).join(" ");
+  s += `<polygon points="${X(0)},${T + ih} ${pts} ${X(items.length - 1)},${T + ih}" fill="var(--s1)" opacity=".10"/>`;
+  s += `<polyline points="${pts}" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round"/>`;
+  items.forEach((d, i) => {
+    const last = i === items.length - 1;
+    s += `<g class="hit" data-tip="${esc(d.tip)}"><rect x="${X(i) - iw / items.length / 2}" y="${T}" width="${iw / items.length}" height="${ih}" fill="transparent"/>` +
+      `<circle cx="${X(i)}" cy="${Y(d.v)}" r="${last ? 5 : 4}" fill="var(--s1)" stroke="var(--panel)" stroke-width="2"/></g>` +
+      `<text x="${X(i)}" y="${H - 6}" text-anchor="middle">${esc(d.k)}</text>`;
+    if (last) s += `<text class="val" x="${X(i)}" y="${Y(d.v) - 10}" text-anchor="end">${fmt(d.v)}</text>`;
+  });
+  el.innerHTML = s + `</svg>`;
+}
+function hbars(el, items, { fmt, color = "var(--s1)", labelW = 200 }) {
+  const W = 760, rowH = 26, T = 4, H = T + items.length * rowH + 4, L = labelW, iw = W - L - 70;
+  const top = Math.max(...items.map(d => d.v), 0) || 1;
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="bar chart">`;
+  items.forEach((d, i) => {
+    const y = T + i * rowH, w = Math.max(2, iw * d.v / top), r = Math.min(4, w);
+    s += `<g class="hit" data-tip="${esc(d.tip)}"><rect x="0" y="${y}" width="${W}" height="${rowH}" fill="transparent"/>` +
+      `<text x="${L - 8}" y="${y + 17}" text-anchor="end">${esc(d.k.length > 34 ? d.k.slice(0, 33) + "…" : d.k)}</text>` +
+      `<path class="bar" d="M${L},${y + 5} H${L + w - r} q${r},0 ${r},${r} V${y + rowH - 5 - r} q0,${r} -${r},${r} H${L} Z" fill="${color}"/>` +
+      `<text class="val" x="${L + w + 6}" y="${y + 17}">${fmt(d.v)}</text></g>`;
+  });
+  el.innerHTML = s + `<line class="axis" x1="${L}" x2="${L}" y1="0" y2="${H}"/></svg>`;
+}
+function otdPill(v) {
+  const c = v >= .9 ? "good" : v >= .8 ? "warn" : "crit", icon = v >= .9 ? "●" : v >= .8 ? "▲" : "■";
+  return `<span class="pill ${c}" title="${c === "good" ? "On target" : c === "warn" ? "Watch" : "Below 80%"}">${icon} ${pct(v)}</span>`;
+}
+
+// ---------- render ----------
+function render() {
+  syncControls();
+  const rows = filtered();
+  const all = agg(rows, () => 0).get(0) || { n: 0, val: 0, frVal: 0, fr: 0, ot: 0, sav: 0, bench: 0 };
+  const direct = rows.filter(r => r[0] !== RDC), dirVal = direct.reduce((a, r) => a + r[6], 0);
+  $("kSpend").textContent = fmtM(all.val); $("kSpendS").textContent = all.n.toLocaleString() + " line items";
+  $("kDirect").textContent = fmtM(dirVal); $("kDirectS").textContent = all.val ? pct(dirVal / all.val, 0) + " of spend" : "–";
+  $("kOtd").textContent = all.n ? pct(all.ot / all.n) : "–"; $("kOtdS").textContent = all.n ? `${(all.n - all.ot).toLocaleString()} late lines` : "";
+  $("kFr").textContent = all.frVal ? pct(all.fr / all.frVal) : "–"; $("kFrS").textContent = all.val ? `freight known for ${pct(all.frVal / all.val, 0)} of value` : "";
+  $("kSav").textContent = all.bench ? fmtM(all.sav) : "–";
+  $("kSavS").textContent = all.bench ? `${pct(all.sav / all.bench)} of ${fmtM(all.bench)} benchmarked` : "no competing-vendor lines in filter";
+
+  const byY = agg(rows, r => r[5]), ys = years.filter(y => y >= state.from && y <= state.to);
+  columns($("cYear"), ys.map(y => { const a = byY.get(y) || { val: 0, n: 0 };
+    return { k: "'" + String(y).slice(2), v: a.val, tip: `<b>${y}</b><br>${fmtM(a.val)} · ${a.n.toLocaleString()} lines` }; }), { fmt: fmtM });
+  const otdItems = ys.map(y => { const a = byY.get(y); return a ? { k: "'" + String(y).slice(2), v: a.ot / a.n, tip: `<b>${y}</b><br>${pct(a.ot / a.n)} on time · ${a.n} lines` } : null; }).filter(Boolean);
+  const lo = Math.max(0, Math.floor(Math.min(...otdItems.map(d => d.v), .9) * 10) / 10 - .1);
+  line($("cOtd"), otdItems, { lo, hi: 1, fmt: v => pct(v, 0) });
+
+  // supplier scorecard
+  const byV = [...agg(direct, r => r[0])].sort((a, b) => b[1].val - a[1].val).slice(0, 12);
+  const vmax = byV.length ? byV[0][1].val : 1;
+  $("tVendor").innerHTML = `<thead><tr><th>Supplier</th><th style="width:28%">Spend</th><th class="n">Spend</th><th class="n">Lines</th><th class="n">On time</th><th class="n">Avg days late</th><th class="n">Freight %</th><th class="n">Over best price</th></tr></thead><tbody>` +
+    byV.map(([k, a]) => `<tr><td title="${esc(D.v[k])}">${esc(D.vshort[k])}</td><td><div class="inbar" style="width:${100 * a.val / vmax}%"></div></td>` +
+      `<td class="n">${fmtM(a.val)}</td><td class="n">${a.n}</td><td class="n">${otdPill(a.ot / a.n)}</td>` +
+      `<td class="n">${a.late ? (a.lateDays / a.late).toFixed(0) : "–"}</td><td class="n">${a.frVal ? pct(a.fr / a.frVal) : "–"}</td>` +
+      `<td class="n">${a.bench ? fmtM(a.sav) + " (" + pct(a.sav / a.bench) + ")" : "–"}</td></tr>`).join("") + `</tbody>`;
+  if (!byV.length) $("tVendor").innerHTML = `<tbody><tr><td>No direct-supplier lines in this filter. Switch the channel to All or Direct suppliers.</td></tr></tbody>`;
+
+  const byG = [...agg(rows, r => r[2])].sort((a, b) => b[1].val - a[1].val);
+  hbars($("cGroup"), byG.map(([k, a]) => ({ k: D.g[k], v: a.val, tip: `<b>${D.g[k]}</b><br>${fmtM(a.val)} · ${pct(a.val / all.val)} of spend` })), { fmt: fmtM, labelW: 90 });
+  const byM = [...agg(rows, r => r[4])].filter(([, a]) => a.frVal > 0).sort((a, b) => b[1].fr / b[1].frVal - a[1].fr / a[1].frVal);
+  hbars($("cMode"), byM.map(([k, a]) => ({ k: D.m[k], v: a.fr / a.frVal, tip: `<b>${D.m[k]}</b><br>Freight ${fmtM(a.fr)} on ${fmtM(a.frVal)} of goods (${pct(a.fr / a.frVal, 2)})` })), { fmt: v => pct(v), labelW: 110, color: "var(--s2)" });
+
+  const byC = [...agg(rows, r => r[3])].sort((a, b) => b[1].val - a[1].val).slice(0, 10), cmax = byC.length ? byC[0][1].val : 1;
+  $("tCountry").innerHTML = `<thead><tr><th>Country</th><th style="width:34%">Spend</th><th class="n">Spend</th><th class="n">Share</th><th class="n">Freight %</th><th class="n">On time</th></tr></thead><tbody>` +
+    byC.map(([k, a]) => `<tr><td>${esc(D.c[k])}</td><td><div class="inbar" style="width:${100 * a.val / cmax}%"></div></td><td class="n">${fmtM(a.val)}</td>` +
+      `<td class="n">${pct(a.val / all.val)}</td><td class="n">${a.frVal ? pct(a.fr / a.frVal) : "–"}</td><td class="n">${otdPill(a.ot / a.n)}</td></tr>`).join("") + `</tbody>`;
+
+  const byP = [...agg(rows.filter(r => r[10] !== null), r => r[1])].sort((a, b) => b[1].sav - a[1].sav).slice(0, 10).filter(([, a]) => a.sav > 0);
+  if (byP.length) hbars($("cSav"), byP.map(([k, a]) => ({ k: D.p[k], v: a.sav,
+    tip: `<b>${esc(D.p[k])}</b><br>Savings ${fmtM(a.sav)} on ${fmtM(a.bench)} benchmarked (${pct(a.sav / a.bench)})` })), { fmt: fmtM, labelW: 250, color: "var(--s2)" });
+  else $("cSav").innerHTML = `<p class="note">No benchmarkable lines in this filter. Savings only apply to direct-supplier lines where a second vendor sold the same item in the same year.</p>`;
+}
+
+// static tables
+const SL = { A_headline_item_year_min2: "Same item + year (headline)", B_item_year_min3: "Same item + year, vendors with ≥3 lines",
+  C_item_year_incoterm_min2: "Same item + year + INCO term", D_item_anyyear_min2_upper_bound: "Same item, any year (inflated)" };
+$("tSens").innerHTML = `<thead><tr><th>Benchmark rule</th><th class="n">Benchmarked</th><th class="n">Savings</th><th class="n">%</th></tr></thead><tbody>` +
+  Object.entries(DATA.scenarios).map(([k, s]) => `<tr${k.startsWith("A") ? ' style="font-weight:600"' : ""}><td>${SL[k]}</td><td class="n">${fmtM(s.benchmarked_spend_usd)}</td><td class="n">${fmtM(s.savings_usd)}</td><td class="n">${s.savings_pct_of_benchmarked.toFixed(1)}%</td></tr>`).join("") + `</tbody>`;
+$("tPv").innerHTML = `<thead><tr><th>Item</th><th class="n">Year</th><th class="n">Vendors</th><th class="n">Pack price range</th><th class="n">Spread</th></tr></thead><tbody>` +
+  DATA.priceVariance.map(p => `<tr><td title="${esc(p.item_description)}">${esc(p.item_description.length > 40 ? p.item_description.slice(0, 39) + "…" : p.item_description)}</td><td class="n">${p.sched_year}</td><td class="n">${p.vendors}</td>` +
+    `<td class="n">$${p.min_pack_price.toFixed(2)}–$${p.max_pack_price.toFixed(2)}</td><td class="n">${p.spread_pct.toFixed(0)}%</td></tr>`).join("") + `</tbody>`;
+render();
+</script>

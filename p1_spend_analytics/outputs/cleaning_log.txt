@@ -1,0 +1,12 @@
+raw rows: 10,324
+rows missing scheduled/delivered date: 0
+freight references: 2,445 lines -> 1,299 anchor lines; 0 reference a line missing from the file
+lines with zero/blank value (kept, excluded from price stats): 17
+freight status coverage:
+                     count           sum
+freight_status                          
+included              1442  8.254004e+07
+invoiced_separately    239  1.909564e+07
+on_sibling_line       2445  3.368308e+08
+recorded              6198  1.189118e+09
+total spend: $1,627,584,457; allocated freight: $68,649,692

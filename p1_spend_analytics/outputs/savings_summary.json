@@ -1,0 +1,32 @@
+{
+  "total_spend_usd": 1627584457.0,
+  "direct_supplier_spend_usd": 542212022.0,
+  "rdc_channel_spend_usd": 1085372435.0,
+  "scenarios": {
+    "A_headline_item_year_min2": {
+      "benchmarked_spend_usd": 310306022.0,
+      "savings_usd": 17424152.0,
+      "savings_pct_of_benchmarked": 5.62,
+      "lines": 2232
+    },
+    "B_item_year_min3": {
+      "benchmarked_spend_usd": 247487025.0,
+      "savings_usd": 13996401.0,
+      "savings_pct_of_benchmarked": 5.66,
+      "lines": 1795
+    },
+    "C_item_year_incoterm_min2": {
+      "benchmarked_spend_usd": 184137493.0,
+      "savings_usd": 5447380.0,
+      "savings_pct_of_benchmarked": 2.96,
+      "lines": 1168
+    },
+    "D_item_anyyear_min2_upper_bound": {
+      "benchmarked_spend_usd": 476610632.0,
+      "savings_usd": 80408731.0,
+      "savings_pct_of_benchmarked": 16.87,
+      "lines": 3810
+    }
+  },
+  "top10_items_share_of_savings": 0.886
+}

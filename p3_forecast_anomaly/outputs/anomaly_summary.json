@@ -1,0 +1,23 @@
+{
+  "lines_scored": 9909,
+  "lines_not_scored_thin_reference": 397,
+  "flag_z": 576,
+  "flag_iforest": 100,
+  "both": 100,
+  "high": 383,
+  "medium": 193,
+  "est_overpay_usd_high": 6467710.0,
+  "est_overpay_usd_all": 11140083.0,
+  "above_reference": 523,
+  "one_off_invoice": 243,
+  "recurring_contract_price": 333,
+  "recurring_groups": 65,
+  "settings": {
+    "z_threshold": 3.5,
+    "mad_floor_log": 0.1,
+    "materiality": 0.25,
+    "min_reference_lines": 8,
+    "iforest_contamination": 0.01
+  },
+  "below_reference": 53
+}

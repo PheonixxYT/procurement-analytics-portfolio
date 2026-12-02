@@ -1,0 +1,29 @@
+item,model,MAPE,WAPE,MAPE_3mo_total
+ARV total (dose units),moving_avg_6,38.8,32.0,14.9
+ARV total (dose units),naive_last,51.4,40.9,25.3
+ARV total (dose units),sarima,56.8,42.7,14.1
+ARV total (dose units),seasonal_naive,39.1,36.4,18.0
+"Efavirenz 600mg, tablets, 30 Tabs",moving_avg_6,323.1,63.9,63.7
+"Efavirenz 600mg, tablets, 30 Tabs",naive_last,270.6,106.0,117.4
+"Efavirenz 600mg, tablets, 30 Tabs",sarima,109.4,65.6,42.2
+"Efavirenz 600mg, tablets, 30 Tabs",seasonal_naive,130.9,84.8,67.4
+"HIV 1/2, Determine Complete HIV Kit, 100 Tests",moving_avg_6,123.2,71.9,57.6
+"HIV 1/2, Determine Complete HIV Kit, 100 Tests",naive_last,216.2,102.6,114.1
+"HIV 1/2, Determine Complete HIV Kit, 100 Tests",sarima,186.4,94.4,84.5
+"HIV 1/2, Determine Complete HIV Kit, 100 Tests",seasonal_naive,189.5,88.5,70.3
+HIV rapid tests total (tests),moving_avg_6,93.1,65.7,54.5
+HIV rapid tests total (tests),naive_last,159.9,90.5,100.8
+HIV rapid tests total (tests),sarima,118.1,73.3,72.9
+HIV rapid tests total (tests),seasonal_naive,140.4,78.9,69.2
+"Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs",moving_avg_6,95.8,63.6,43.0
+"Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs",naive_last,156.7,77.3,77.6
+"Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs",sarima,101.9,90.1,63.0
+"Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs",seasonal_naive,118.9,64.6,48.2
+"Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs",moving_avg_6,3009.0,70.7,101.3
+"Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs",naive_last,2840.3,94.3,130.4
+"Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs",sarima,1862.6,82.2,73.5
+"Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs",seasonal_naive,1312.5,87.9,144.0
+"Nevirapine 200mg, tablets, 60 Tabs",moving_avg_6,6750.7,100.5,377.8
+"Nevirapine 200mg, tablets, 60 Tabs",naive_last,5341.5,142.7,748.9
+"Nevirapine 200mg, tablets, 60 Tabs",sarima,8578.7,82.5,124.4
+"Nevirapine 200mg, tablets, 60 Tabs",seasonal_naive,5428.6,131.0,170.7
