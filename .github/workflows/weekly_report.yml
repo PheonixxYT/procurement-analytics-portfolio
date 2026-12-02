@@ -1,0 +1,59 @@
+name: Weekly procurement report
+
+on:
+  schedule:
+    - cron: "30 3 * * 1"     # Mondays 03:30 UTC = 09:00 IST
+  workflow_dispatch:
+    inputs:
+      as_of:
+        description: "Optional as-of date (YYYY-MM-DD) for the alert window"
+        required: false
+
+permissions:
+  contents: write            # lets the job commit the report back to the repo
+
+concurrency:
+  group: weekly-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download source data
+        run: SKIP_DATACO=1 bash scripts/download_data.sh
+
+      - name: Run forecast + price alerts
+        env:
+          AS_OF: ${{ github.event.inputs.as_of }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: python p3_forecast_anomaly/src/run_weekly.py
+
+      - name: Upload report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-report-${{ github.run_number }}
+          path: |
+            p3_forecast_anomaly/reports/
+            p3_forecast_anomaly/outputs/*.png
+          retention-days: 30
+
+      - name: Commit report to repo
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add p3_forecast_anomaly/reports/
+          git diff --cached --quiet && echo "no report changes" && exit 0
+          git commit -m "Weekly procurement report $(date -u +%F)"
+          git push
